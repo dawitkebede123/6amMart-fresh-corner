@@ -1,0 +1,8 @@
+[
+  { "id": "vegetables", "name": "Vegetables", "icon": "🥬" },
+  { "id": "fruits", "name": "Fruits", "icon": "🍎" },
+  { "id": "groceries", "name": "Groceries", "icon": "🛒" },
+  { "id": "dairy", "name": "Dairy", "icon": "🥛" },
+  { "id": "meat", "name": "Meat", "icon": "🍗" },
+  { "id": "ethiopian-staples", "name": "Ethiopian Staples", "icon": "🌶️" }
+]
